@@ -169,6 +169,18 @@
         ],
         "certifications": [
             {
+                "titre": "Microsoft Certified: Azure AI Fundamentals",
+                "institution": "Microsoft",
+                "dateDeDelivrance": "Juin 2026",
+                "lienCertificat": "https://learn.microsoft.com/en-us/users/zineeddinetoubal-4689/credentials/b0e7004129a8f651?ref=https%3A%2F%2Fwww.linkedin.com%2F"
+            },
+            {
+                "titre": "GitHub Copilot",
+                "institution": "Microsoft",
+                "dateDeDelivrance": "Juin 2026",
+                "lienCertificat": "https://learn.microsoft.com/en-us/users/zineeddinetoubal-4689/credentials/bbb7cb864b510563?ref=https%3A%2F%2Fwww.linkedin.com%2F"
+            },
+            {
                 "titre": "IBM Applied DevOps Engineering Certificat Professionnel",
                 "institution": "IBM - Coursera",
                 "dateDeDelivrance": "Janvier 2026",
